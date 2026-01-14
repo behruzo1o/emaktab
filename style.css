@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+option{
+    background-color: antiquewhite;
+    color: black;
+    font-size: 16px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(29, 26, 26, 0.427);
+    box-shadow:1px 1px 100px rgba(255, 255, 255, 0);
+    gap: 15px;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    color: rgba(0, 0, 0, 0.521);
+    font-size: 17px;
+}
+ul :hover{
+    color: black;
+}
+
+.nav img{
+    width: 200px;
+    height: 100px;
+}
+
+.nav select{
+    color: rgb(31, 142, 247);
+    border: none ;
+    background-color: white;
+    font-size: 17px;
+}
+
+
+.nav .b1{
+    width: 75px;
+    height: 35px;
+    background-color: white;
+    color: rgb(0, 119, 255);
+    border: 2px solid rgb(0, 119, 255);
+    border-radius: 5px;
+} 
+
+.b1:hover{
+    background-color: rgba(0, 119, 255);
+    color: white;
+    
+}
+
+.nav .b2{
+    width: 150px;
+    height: 35px;
+    background-color: white;
+    color: rgba(7, 219, 7, 0.829);
+    border: 2px solid rgba(7, 219, 7, 0.829);
+    border-radius: 5px;
+}
+
+.b2:hover{
+    background-color: rgba(5, 186, 5, 0.872);
+    color: white;
+}
+
+
+.ota {
+    width: 950px;
+    height: 450px;
+    border: 1px solid black;
+    margin: 0 auto;
+    
+}
+
+.nav2{
+    border: 1px solid rgba(0, 0, 255, 0.705);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px;
+    color: white;
+    background-color: rgba(2, 2, 92, 0.847);
+}
+
+.nav2 a{
+    color: white;
+}
+
+.ota2 .input1{
+    width: 400px;
+    height: 50px;
+    border-radius: 6px;
+    background-color: rgba(211, 210, 208, 0.148);
+    font-size: 20px;
+}
+.ota2{
+    margin-top: 35px;
+    margin-left: 40px;
+}
+.ota2 .label1{
+  font-size: 19px;
+}
+
+.ota3 .label2{
+    font-size: 19px;
+}
+.ota3 .input2{
+     width: 400px;
+    height: 50px;
+    border-radius: 6px;
+    background-color: rgba(211, 210, 208, 0.148);
+    font-size: 20px;
+}
+.ota3{
+       margin-top: 20px;
+    margin-left: 40px;
+}
+
+.ota4 .but1 {
+    width: 200px;
+    height: 50px;
+    margin-left: 40px;
+    margin-top: 10px;
+    background-color: rgba(16, 161, 3, 0.938);
+    font-size: 20px;
+    color: rgba(243, 242, 242, 0.961);
+     border: 1px solid rgba(1, 90, 2, 0.904);
+    border-radius: 8px;
+}
+
+
+ .ota4  :hover{
+    background-color: rgba(2, 122, 10, 0.845);
+   
+}
+
+
+.ota5{
+    border: 1px solid rgba(108, 106, 106, 0.838);
+    width: 950px;
+    height: 82px;
+    margin: 0 auto;
+    font-size: 18px;
+    display: flex;
+    background-color: rgba(235, 235, 239, 0.856);
+}
+.ota5 p{
+    margin-top: 31px;
+    margin-left: 40px;
+}
+.ota5 a{
+      margin-top: 31px;
+    margin-left: 10px;
+    color: rgb(21, 20, 20);
+}
+
+
